@@ -14,7 +14,7 @@ public class RespawnHandler : NetworkBehaviour
             return;
         }
 
-        PlayerTank[] players = FindObjectsOfType<PlayerTank>();
+        PlayerTank[] players = FindObjectsByType<PlayerTank>(FindObjectsSortMode.None);
 
         foreach (PlayerTank player in players)
         {

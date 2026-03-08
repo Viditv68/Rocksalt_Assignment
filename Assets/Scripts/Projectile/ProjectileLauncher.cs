@@ -22,6 +22,7 @@ public class ProjectileLauncher : NetworkBehaviour
     [SerializeField] private float muzzleFlashDuration = 2f;
     
     [SerializeField] private Player player;
+    public int score = 0;
 
 
     private bool shouldFire = false;

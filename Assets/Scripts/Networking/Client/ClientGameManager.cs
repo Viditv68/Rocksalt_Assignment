@@ -44,7 +44,7 @@ public class ClientGameManager : IDisposable
     }
     catch (Exception e)
     {
-     Debug.Log(e);
+      Debug.Log(e);
       return;
     }
 
